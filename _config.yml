@@ -1,4 +1,5 @@
 baseurl: ''
+url: 'https://hyundaiboram.netlify.app'
 exclude: ['README.md']
 permalink: pretty
 title: 'Hyundai Boram'
